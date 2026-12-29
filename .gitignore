@@ -1,0 +1,30 @@
+# Local environments and credentials
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Inputs, checkpoints and generated results
+/data/
+/prepared*/
+/finetunes/
+/weights/
+/results*/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.npz
+*.npy
+*.jsonl
+*.csv
+*.tif
+*.tiff
+*.log
