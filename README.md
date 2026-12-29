@@ -1,4 +1,4 @@
-# Predicting habitat suitability for 10 mosquito species with fine-tuned TabPFN
+# The unseen must be mapped: Predicting habitat suitability for 10 mosquito species with fine-tuned TabPFN
 
 This repository contains the code behind habitat suitability predictions for 10 mosquito species, including *Aedes albopictus* and *Aedes aegypti*. The experiments pair mosquito occurrence records and sampled background locations with 19 WorldClim bioclimatic variables and elevation. A fine-tuned TabPFN-3 classifier estimates relative habitat suitability for each species.
 
